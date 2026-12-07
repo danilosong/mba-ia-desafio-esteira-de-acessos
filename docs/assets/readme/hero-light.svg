@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Esteira de acessos da Nimbus">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<rect width="1200" height="300" rx="22" fill="#f8fafc"/>
+<rect x="1" y="1" width="1198" height="298" rx="22" fill="none" stroke="#e2e8f0"/>
+<rect x="60" y="62" width="52" height="52" rx="14" fill="url(#g)"/>
+<path d="M74 89 l9 9 l17 -19" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="87" font-size="15" fill="#64748b" font-family="Inter,Segoe UI,Arial,sans-serif" letter-spacing="3" font-weight="600">NIMBUS · GOOGLE ADK 2</text>
+<text x="128" y="112" font-size="13" fill="#64748b" font-family="Inter,Segoe UI,Arial,sans-serif">MBA IA · Desafio</text>
+<text x="60" y="170" font-size="44" fill="#0f172a" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="800">Esteira de acessos</text>
+<text x="60" y="208" font-size="19" fill="#334155" font-family="Inter,Segoe UI,Arial,sans-serif">Do pedido do RH em texto livre aos acessos exatos da política,</text>
+<text x="60" y="234" font-size="19" fill="#334155" font-family="Inter,Segoe UI,Arial,sans-serif">criados uma única vez, com o gestor aprovando o que é sensível.</text>
+<rect x="640" y="132" width="120" height="56" rx="12" fill="url(#g)"/>
+<text x="700" y="157" font-size="14" fill="#fff" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="700">política</text>
+<text x="700" y="176" font-size="12" fill="#fff" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" opacity="0.9">em código</text>
+<path d="M600 160 L640 160" stroke="#2563eb" stroke-width="2"/>
+<rect x="560" y="142" width="40" height="36" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="580" y="166" font-size="14" fill="#2563eb" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="700">RH</text>
+<rect x="830" y="70" width="150" height="36" rx="9" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="852" y="94" font-size="15" fill="#2563eb" font-family="Inter,Segoe UI,Arial,sans-serif">✉</text>
+<text x="876" y="94" font-size="15" fill="#0f172a" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="600">E-mail</text>
+<path d="M760 160 C 795 160, 795 88, 830 88" stroke="#2563eb" stroke-width="2" fill="none" opacity="0.75"/><rect x="830" y="116" width="150" height="36" rx="9" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="852" y="140" font-size="15" fill="#2563eb" font-family="Inter,Segoe UI,Arial,sans-serif">⌥</text>
+<text x="876" y="140" font-size="15" fill="#0f172a" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="600">GitHub</text>
+<path d="M760 160 C 795 160, 795 134, 830 134" stroke="#2563eb" stroke-width="2" fill="none" opacity="0.75"/><rect x="830" y="162" width="150" height="36" rx="9" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="852" y="186" font-size="15" fill="#2563eb" font-family="Inter,Segoe UI,Arial,sans-serif">#</text>
+<text x="876" y="186" font-size="15" fill="#0f172a" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="600">Chat</text>
+<path d="M760 160 C 795 160, 795 180, 830 180" stroke="#2563eb" stroke-width="2" fill="none" opacity="0.75"/><rect x="830" y="208" width="150" height="36" rx="9" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="852" y="232" font-size="15" fill="#2563eb" font-family="Inter,Segoe UI,Arial,sans-serif">☁</text>
+<text x="876" y="232" font-size="15" fill="#0f172a" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="600">Nuvem</text>
+<path d="M760 160 C 795 160, 795 226, 830 226" stroke="#2563eb" stroke-width="2" fill="none" opacity="0.75"/>
+<rect x="1010" y="134" width="140" height="52" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-dasharray="5 4"/>
+<text x="1080" y="157" font-size="13" fill="#0f172a" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="700">gestor aprova</text>
+<text x="1080" y="175" font-size="12" fill="#64748b" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif">sensíveis</text>
+<path d="M980 133 C 995 133, 995 160, 1010 160" stroke="#7c3aed" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+<path d="M980 225 C 995 225, 995 160, 1010 160" stroke="#7c3aed" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+</svg>
